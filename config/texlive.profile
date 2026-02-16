@@ -54,7 +54,6 @@ collection-fontsrecommended 1
 collection-fontutils 1
 collection-formatsextra 1
 collection-langenglish 1
-collection-langeuropean 1
 collection-langgerman 1
 collection-latex 1
 collection-latexextra 1
@@ -80,6 +79,7 @@ collection-langchinese 0
 collection-langcjk 0
 collection-langcyrillic 0
 collection-langczechslovak 0
+collection-langeuropean 0
 collection-langfrench 0
 collection-langgreek 0
 collection-langitalian 0
